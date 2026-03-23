@@ -2,7 +2,7 @@ const produtos = [
     { id: 1, cat: 'nacionais', nome: 'Flamengo Home', preco: 89.90, img: 'img/flamengo.png', desc: 'A clássica Manto Sagrado. Listras em vermelho e preto com tecido premium.' },
     { id: 2, cat: 'nacionais', nome: 'Palmeiras Oficial', preco: 89.90, img: 'img/palmeiras.png', desc: 'O verde imponente da Academia com detalhes em dourado.' },
     { id: 3, cat: 'nacionais', nome: 'Grêmio Tricolor', preco: 89.90, img: 'img/gremio.png', desc: 'As tradicionais listras do imortal com acabamento de alta qualidade.' },
-    { id: 4, cat: 'nacionais', nome: 'Inter Colorada', preco: 89.90, img: 'img/inter.png', desc: 'O vermelho vibrante do Clube do Povo, foco em tradição e conforto.' },
+    { id: 4, cat: 'nacionais', nome: 'Pano de Chão', preco: 89.90, img: 'img/inter.png', desc: 'O vermelho vibrante do Clube do Povo, foco em tradição e conforto.' },
     { id: 5, cat: 'internacionais', nome: 'Real Madrid', preco: 99.90, img: 'img/real.png', desc: 'A realeza do futebol. O branco clássico dos merengues.' },
     { id: 6, cat: 'internacionais', nome: 'Manchester City', preco: 99.90, img: 'img/city.png', desc: 'O azul celeste moderno que domina a Inglaterra.' },
     { id: 7, cat: 'internacionais', nome: 'Barcelona', preco: 99.90, img: 'img/barca.png', desc: 'O poder das cores da Catalunha em design exclusivo.' },
