@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Shirt - Camisas de Futebol</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo" onclick="window.location.reload()" style="cursor:pointer">
+            <img src="img/logo.png" alt="New Shirt Logo">
+        </div>
+        
+        <div class="header-icons">
+            <button id="search-toggle" class="icon-btn">🔍</button>
+            <button id="cart-btn" class="icon-btn">🛒</button>
+        </div>
+
+        <div id="search-bar-container" class="search-bar-hidden">
+            <input type="text" id="search-input" placeholder="O que você procura?">
+            <button id="search-exec">OK</button>
+        </div>
+    </header>
+
+    <main id="content-area">
+        <section class="hero">
+            <h1>CAMISAS DE <br><span>FUTEBOL</span></h1>
+            <button class="btn-primary" onclick="loadCategory('todas')">VER COLEÇÃO</button>
+            <div class="hero-image">
+                <img src="img/gremio.png" alt="Grêmio" onclick="loadCategory('nacionais')"> 
+                <img src="img/real.png" alt="Real Madrid" onclick="loadCategory('internacionais')">
+                <img src="img/br70.png" alt="Brasil 1970" onclick="loadCategory('retro')">
+            
+            </div>
+        </section>
+
+        <section class="categories">
+            <h2>CATEGORIAS</h2>
+            <div class="category-grid">
+                <div class="cat-card" onclick="loadCategory('nacionais')">NACIONAIS</div>
+                <div class="cat-card" onclick="loadCategory('internacionais')">EUROPEIAS</div>
+                <div class="cat-card" onclick="loadCategory('retro')">RETRÔ</div>
+                <div class="cat-card" onclick="loadCategory('personalizadas')">PERSONALIZADAS</div>
+            </div>
+        </section>
+    </main>
+
+    <div id="details-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-btn-modal" onclick="closeDetails()">&times;</button>
+            <div id="details-body"></div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="cart-overlay">
+        <div class="cart-container">
+            <div class="cart-header">
+                <h3>MINHA SACOLA</h3>
+                <button id="close-cart" class="close-btn">&times;</button>
+            </div>
+            <div id="cart-items-container" class="cart-items"></div>
+            <div class="cart-footer">
+                <div class="total-area"><span>TOTAL</span><span id="total">R$ 0,00</span></div>
+                <button class="btn-finalize" onclick="irParaPagamento()">🚀 FINALIZAR NO WHATSAPP</button>
+            </div>
+        </div>
+    </div>
+    
+
+    <footer>
+        <p onclick="loadSobreNos()" style="cursor:pointer; transition: 0.3s;" onmouseover="this.style.color='#5dade2'" onmouseout="this.style.color='#87CEEB'">
+            @NEWSHIRT
+        </p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
